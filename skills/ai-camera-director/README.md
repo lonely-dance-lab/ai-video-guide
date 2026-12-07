@@ -93,7 +93,15 @@ https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=
 npx skills add lonely-dance-lab/ai-video-guide --skill ai-camera-director
 ```
 
-运行后它会问你装给哪个 Agent，用方向键选中你用的（比如 Claude Code），回车确认。它会自动放进对应的 skills 目录，不用手动下载仓库。
+运行后它会列出 Agent 让你选：用方向键移动，**按空格勾选**你用的 Agent（比如 Claude Code），再按回车确认。直接回车不勾选的话，只会装到通用目录 `~/.agents/skills/`。
+
+skill 会装在通用目录 `~/.agents/skills/` 里，多个 Agent 共用这一份。**Claude Code 不读这个目录**，如果装完后 Claude Code 说看不到这个 skill，运行下面这行，给它建一个快捷方式（软链接）：
+
+```bash
+ln -s ~/.agents/skills/ai-camera-director ~/.claude/skills/ai-camera-director
+```
+
+以后用 `npx skills update` 更新 skill，快捷方式指向的是同一份文件，会跟着更新。
 
 需要电脑上装有 Node.js。运行时提示找不到 `npx`，先到 https://nodejs.org 下载安装 Node.js，再运行一次。
 
@@ -169,6 +177,9 @@ cp -r ai-video-guide/skills/ai-camera-director ~/.claude/skills/
 
 **问 Agent 时它说没有 get_account 这个工具？**
 MCP 还没连上。回到第 2 步和第 3 步检查。Claude Code 用户先输入 `/mcp`，看 renoise 是不是已连接；没连接就重新选 **Authenticate**。
+
+**装好了，但 Claude Code 说看不到这个 skill？**
+多半是只装到了通用目录。按第 4 步方式一里的 `ln -s` 那行建个快捷方式，再开一个新对话问一次。
 
 **装好了 skill，但 Agent 不按步骤走？**
 先问它能不能看到 ai-camera-director。能看到的话，在第一句话里明确写「用 ai-camera-director」。
