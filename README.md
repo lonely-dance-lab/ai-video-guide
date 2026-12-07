@@ -12,6 +12,16 @@
 
 ## 通用安装方式
 
+一行命令安装（需要 Node.js）：
+
+```bash
+npx skills add lonely-dance-lab/ai-video-guide --skill <skill 名>
+```
+
+运行后选择要装给哪个 Agent 即可。
+
+也可以手动下载：
+
 ```bash
 git clone https://github.com/lonely-dance-lab/ai-video-guide.git
 cp -r ai-video-guide/skills/<skill 名> ~/.claude/skills/

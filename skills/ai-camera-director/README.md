@@ -85,9 +85,21 @@ https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=
 
 ## 第 4 步：安装这个 skill
 
+**方式一：一行命令安装（推荐）**
+
 在终端里运行：
 
-这个 skill 收录在「AI 视频不完全指南」系列仓库里，先下载仓库，再把 skill 文件夹复制到 Agent 的 skills 目录。在终端里依次运行：
+```bash
+npx skills add lonely-dance-lab/ai-video-guide --skill ai-camera-director
+```
+
+运行后它会问你装给哪个 Agent，用方向键选中你用的（比如 Claude Code），回车确认。它会自动放进对应的 skills 目录，不用手动下载仓库。
+
+需要电脑上装有 Node.js。运行时提示找不到 `npx`，先到 https://nodejs.org 下载安装 Node.js，再运行一次。
+
+**方式二：手动下载**
+
+先下载仓库，再把 skill 文件夹复制到 Agent 的 skills 目录：
 
 ```bash
 git clone https://github.com/lonely-dance-lab/ai-video-guide.git
