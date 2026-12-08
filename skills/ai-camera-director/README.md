@@ -199,7 +199,7 @@ MCP 还没连上。回到第 2 步和第 3 步检查。Claude Code 用户先输�
 | `SKILL.md` | 主流程和规矩 |
 | `references/camera-moves.md` | 运镜字典：适合拍什么、怎么写、什么时候别用 |
 | `references/prompt-templates.md` | 首帧图、长镜头、多角色、转场、产品的提示词模板 |
-| `references/model-notes.md` | HappyWan、Seedance 2.5 等模型的注意事项和价格参考 |
+| `references/model-notes.md` | HappyWan、Seedance 2.5 等模型的注意事项 |
 | `references/troubleshooting.md` | 出问题时怎么找原因、怎么改 |
 
 ## 许可

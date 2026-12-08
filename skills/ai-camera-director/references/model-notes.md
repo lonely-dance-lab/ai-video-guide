@@ -1,6 +1,6 @@
 # 模型注意事项
 
-以下是写这份 skill 时（2026 年 12 月）在 Renoise 上查到的情况。模型参数和价格会变，**生成前一律以 `list_models` 和 `estimate_cost` 的实时结果为准**。
+以下是写这份 skill 时（2026 年 12 月）在 Renoise 上查到的情况。模型参数会变，**生成前一律以 `list_models` 和 `estimate_cost` 的实时结果为准**。
 
 模型 ID 以 `list_models` 返回的为准。比如 HappyWan 在内测期的 ID 是 `happywan-preview-cn`，正式上线后可能会变，不要凭记忆写死。
 
@@ -37,15 +37,4 @@
 ## 首帧图模型
 
 - 默认用 `re-image-2.6-sunburst-cn`：构图、文字、多参考图的指令遵循都比较稳，支持 1K / 2K / 4K
-- 需要更便宜的写实图时可以换 `seedream-5-5-cn`
-
-## 价格参考（2026-12-07 实际报价，480P，带声音）
-
-| 模型 | 每秒积分 | 举例 |
-| --- | --- | --- |
-| HappyWan | 9 | 45 秒 405 积分，25 秒 225 积分 |
-| Seedance 2.5 | 16 | 30 秒 480 积分，25 秒 400 积分 |
-| Re Open Image 2.6 Sunburst（1K） | 每张 14 | |
-| Seedream 5.5（1K） | 每张 7 | |
-
-升到 720P、1080P 会更贵，先用 `estimate_cost` 查。
+- 想要另一种写实风格时，可以换 `seedream-5-5-cn`
