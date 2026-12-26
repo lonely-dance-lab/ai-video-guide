@@ -1,4 +1,4 @@
-# ai-video-edit-taste：AI 剪辑不 low 配方
+# ai-edit-director：AI 剪辑导演
 
 「AI 视频不完全指南」系列 skill 之一。
 
@@ -35,7 +35,7 @@
 **方式一：一行命令安装（推荐）**
 
 ```bash
-npx skills add lonely-dance-lab/ai-video-guide --skill ai-video-edit-taste
+npx skills add lonely-dance-lab/ai-video-guide --skill ai-edit-director
 ```
 
 运行后用方向键移动，**按空格勾选**你用的 Agent，再按回车确认。
@@ -43,7 +43,7 @@ npx skills add lonely-dance-lab/ai-video-guide --skill ai-video-edit-taste
 skill 会装在通用目录 `~/.agents/skills/` 里。**Claude Code 不读这个目录**，装完后如果 Claude Code 说看不到这个 skill，运行：
 
 ```bash
-ln -s ~/.agents/skills/ai-video-edit-taste ~/.claude/skills/ai-video-edit-taste
+ln -s ~/.agents/skills/ai-edit-director ~/.claude/skills/ai-edit-director
 ```
 
 需要电脑上装有 Node.js。提示找不到 `npx` 的话，先到 https://nodejs.org 安装 Node.js。
@@ -52,7 +52,7 @@ ln -s ~/.agents/skills/ai-video-edit-taste ~/.claude/skills/ai-video-edit-taste
 
 ```bash
 git clone https://github.com/lonely-dance-lab/ai-video-guide.git
-cp -r ai-video-guide/skills/ai-video-edit-taste ~/.claude/skills/
+cp -r ai-video-guide/skills/ai-edit-director ~/.claude/skills/
 ```
 
 其他 Agent 把最后的目录换成对应的 skills 目录：
@@ -64,9 +64,9 @@ cp -r ai-video-guide/skills/ai-video-edit-taste ~/.claude/skills/
 | Antigravity | `~/.gemini/config/skills/` |
 | 通用目录（很多 Agent 都会读） | `~/.agents/skills/` |
 
-不会用 git 的话，在仓库页面点 **Code → Download ZIP**，解压后把 `skills/ai-video-edit-taste` 文件夹整个放进上面的目录。
+不会用 git 的话，在仓库页面点 **Code → Download ZIP**，解压后把 `skills/ai-edit-director` 文件夹整个放进上面的目录。
 
-✅ **成功的标志**：重新打开 Agent，问它「你能看到 ai-video-edit-taste 这个 skill 吗？」，它回答能看到就装好了。
+✅ **成功的标志**：重新打开 Agent，问它「你能看到 ai-edit-director 这个 skill 吗？」，它回答能看到就装好了。
 
 ---
 
@@ -77,7 +77,7 @@ cp -r ai-video-guide/skills/ai-video-edit-taste ~/.claude/skills/
 Agent 能直接操作剪辑工具或剪辑软件时，把下面这段话发给它，方括号换成你的内容：
 
 ```text
-用 ai-video-edit-taste 帮我剪这条视频。
+用 ai-edit-director 帮我剪这条视频。
 素材：[素材在哪]
 平台和画幅：[抖音竖屏 / X 横屏 / ……]
 时长：[30 秒左右]
@@ -97,7 +97,7 @@ Agent 能直接操作剪辑工具或剪辑软件时，把下面这段话发给�
 **只想拆一条参考视频**
 
 ```text
-用 ai-video-edit-taste 拆一下这条参考视频：[路径]
+用 ai-edit-director 拆一下这条参考视频：[路径]
 按 09 的表格拆，总结它的固定套路，再改写成我能发给剪辑工具的指令。
 ```
 

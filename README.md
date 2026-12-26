@@ -7,7 +7,7 @@
 | Skill | 做什么 | 需要 |
 | --- | --- | --- |
 | [ai-camera-director](skills/ai-camera-director/) | AI 运镜导演：首帧图 + 分段运镜 + 四段式提示词，一句话出分镜并生成视频 | Renoise MCP |
-| [ai-video-edit-taste](skills/ai-video-edit-taste/) | AI 剪辑不 low 配方：开场、节奏、字幕花字、动效、声音的带数字规则，加迭代话术和交片自查清单 | 无，任意 Agent 或 AI 剪辑工具 |
+| [ai-edit-director](skills/ai-edit-director/) | AI 剪辑导演：开场、节奏、字幕花字、动效、声音的带数字规则，加迭代话术和交片自查清单 | 无，任意 Agent 或 AI 剪辑工具 |
 
 每个 skill 的安装和使用步骤，见各自文件夹里的 README。
 
